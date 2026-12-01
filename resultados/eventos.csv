@@ -1,0 +1,4 @@
+algoritmo,entrada,n,evento
+Quicksort,Ascendente,32000,Proceso terminado con error (codigo -1073741571): posible desbordamiento de pila
+Quicksort,Descendente,64000,Proceso terminado con error (codigo -1073741571): posible desbordamiento de pila
+Quicksort,Duplicados,256000,Proceso terminado con error (codigo -1073741571): posible desbordamiento de pila
